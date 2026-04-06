@@ -1,0 +1,1978 @@
+{
+  "info": {
+    "_postman_id": "95705908-d54a-406c-a1e0-73fc6a8c3964",
+    "name": "0.final",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52616523",
+    "_collection_link": "https://go.postman.co/collection/52616523-95705908-d54a-406c-a1e0-73fc6a8c3964?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "auth",
+      "item": [
+        {
+          "name": "sign up",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"ahmed staff\",\r\n  \"email\": \"ahmed@test.com\",\r\n  \"password\": \"Password1\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/auth/signup",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "signup"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"ahmed@test.com\",\r\n    \"password\": \"Password1\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "verify email",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"mahmoud@test.com\",\r\n    \"password\": \"Password1\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/auth/verify-email/19508b56d6d6b13e703b4ac2cd35dc25b7b9c91c1a279865980eddf7958d3999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "verify-email",
+                "19508b56d6d6b13e703b4ac2cd35dc25b7b9c91c1a279865980eddf7958d3999"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "forgot password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"mahmoud@test.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/auth/forgot-password",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "forgot-password"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "reset password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"password\":\"Newpass1\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/auth/reset-password/ff62274208fc729e0b11b24bfc69f7277382f099bbe75cdfa4fffaaefb5546e9",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "reset-password",
+                "ff62274208fc729e0b11b24bfc69f7277382f099bbe75cdfa4fffaaefb5546e9"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "resend verification",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"ahmed@test.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/auth/resend-verification",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "resend-verification"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "users",
+      "item": [
+        {
+          "name": "profile",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"omar\",\r\n  \"email\": \"omar@gmail.com\",\r\n  \"password\": \"Password2\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/users/profile",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "users",
+                "profile"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update profile",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"phone\": \"01276571821\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/users/profile",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "users",
+                "profile"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete profile",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"ahmed@test.com\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/users/profile",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "users",
+                "profile"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "uplode avatar",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "avatar",
+                  "type": "file",
+                  "uuid": "b825fc39-c4b5-478f-b8b3-0fb57bcbfb6b",
+                  "src": "/E:/0000.Mahmoud/projects/My projects/NTI Projects/0.backend/backend final/final/uploads/1.webp"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/users/upload-avatar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "users",
+                "upload-avatar"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "categories",
+      "item": [
+        {
+          "name": "create category",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"labs\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/categories",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "all categories",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"electronics\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/categories",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update category",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"mobiles\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/categories/69d24f545b2a3e6b540de6b9",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "categories",
+                "69d24f545b2a3e6b540de6b9"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete category",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"mobiles\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/categories/69d24f8b5b2a3e6b540de6ba",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "categories",
+                "69d24f8b5b2a3e6b540de6ba"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "subcategory",
+      "item": [
+        {
+          "name": "create subcategory",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"mobiles\",\r\n    \"category\":\"69d24f545b2a3e6b540de6b9\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/subcategories",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "subcategories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get single subcategory",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"electronics\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/subcategories/69d2dbd9e18bfe740f0699ac",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "subcategories",
+                "69d2dbd9e18bfe740f0699ac"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get subcategory by category id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"electronics\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/categories/69d24f545b2a3e6b540de6b9/subcategories/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "categories",
+                "69d24f545b2a3e6b540de6b9",
+                "subcategories",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update subcategory",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"smart phones\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/subcategories/69d2dbd9e18bfe740f0699ac",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "subcategories",
+                "69d2dbd9e18bfe740f0699ac"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete subcategory",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/v1/subcategories/69d2dbd9e18bfe740f0699ac",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "subcategories",
+                "69d2dbd9e18bfe740f0699ac"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "products",
+      "item": [
+        {
+          "name": "create product",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "iphone 15",
+                  "type": "text",
+                  "uuid": "8dfc45e8-8763-4622-9fa9-1043b58c0028"
+                },
+                {
+                  "key": "description",
+                  "value": "apple mobile version 15",
+                  "type": "text",
+                  "uuid": "ecd448b2-024e-41d9-88c5-a811d9e2bd8f"
+                },
+                {
+                  "key": "price",
+                  "value": "50000",
+                  "type": "text",
+                  "uuid": "289b26ac-c456-4bd4-aaa5-d091fa89f33a"
+                },
+                {
+                  "key": "stock",
+                  "value": "10",
+                  "type": "text",
+                  "uuid": "9f716548-daff-4c02-b5e2-b6d3a56aefa0"
+                },
+                {
+                  "key": "category",
+                  "value": "69d24f545b2a3e6b540de6b9",
+                  "type": "text",
+                  "uuid": "c302335a-0556-429c-ab2c-73c486647c45"
+                },
+                {
+                  "key": "subcategory",
+                  "value": "69d2dbd9e18bfe740f0699ac",
+                  "type": "text",
+                  "uuid": "cb235830-50f2-4890-85c8-f097f2a8bac1"
+                },
+                {
+                  "key": "images",
+                  "type": "file",
+                  "uuid": "24388e35-902b-4a72-b089-6b9effb93857",
+                  "src": "/E:/0000.Mahmoud/projects/My projects/NTI Projects/0.backend/backend final/final/uploads/1.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/products",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "products"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update product",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "iphone 15",
+                  "type": "text",
+                  "uuid": "8dfc45e8-8763-4622-9fa9-1043b58c0028"
+                },
+                {
+                  "key": "description",
+                  "value": "apple mobile 15",
+                  "type": "text",
+                  "uuid": "ecd448b2-024e-41d9-88c5-a811d9e2bd8f"
+                },
+                {
+                  "key": "price",
+                  "value": "50000",
+                  "type": "text",
+                  "uuid": "289b26ac-c456-4bd4-aaa5-d091fa89f33a"
+                },
+                {
+                  "key": "stock",
+                  "value": "3",
+                  "type": "text",
+                  "uuid": "9f716548-daff-4c02-b5e2-b6d3a56aefa0"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/products/69d2e16d782914f370af8868",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "products",
+                "69d2e16d782914f370af8868"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete product",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "iphone 15",
+                  "type": "text",
+                  "uuid": "8dfc45e8-8763-4622-9fa9-1043b58c0028"
+                },
+                {
+                  "key": "description",
+                  "value": "apple mobile 15",
+                  "type": "text",
+                  "uuid": "ecd448b2-024e-41d9-88c5-a811d9e2bd8f"
+                },
+                {
+                  "key": "price",
+                  "value": "50000",
+                  "type": "text",
+                  "uuid": "289b26ac-c456-4bd4-aaa5-d091fa89f33a"
+                },
+                {
+                  "key": "stock",
+                  "value": "3",
+                  "type": "text",
+                  "uuid": "9f716548-daff-4c02-b5e2-b6d3a56aefa0"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/products/69d2e16d782914f370af8868",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "products",
+                "69d2e16d782914f370af8868"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update stock",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTM0MzcxNiwiZXhwIjoxNzc1NDMwMTE2fQ.8Tgf9DwEbBzUasoxtF4bx3gYSFYrodBO-gMPUQ4-N4Q",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"stock\":5\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/products/69d2e16d782914f370af8868/stock",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "products",
+                "69d2e16d782914f370af8868",
+                "stock"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all products",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/products",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "products"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "app products with query",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/products?page=1&limit=10&minPrice=100&maxPrice=60000&sort=price_asc",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "products"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                },
+                {
+                  "key": "minPrice",
+                  "value": "100"
+                },
+                {
+                  "key": "maxPrice",
+                  "value": "60000"
+                },
+                {
+                  "key": "sort",
+                  "value": "price_asc"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get product by id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/products/69d2e16d782914f370af8868",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "products",
+                "69d2e16d782914f370af8868"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "products by category",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/products/category/69d24f545b2a3e6b540de6b9",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "products",
+                "category",
+                "69d24f545b2a3e6b540de6b9"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "products by subcategory",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/products/subcategory/69d2dbd9e18bfe740f0699ac",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "products",
+                "subcategory",
+                "69d2dbd9e18bfe740f0699ac"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "cart",
+      "item": [
+        {
+          "name": "add to cart",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE4ODkwYTAzZmFkNmFlMGNlNmFkMSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc1NDI2MDI3LCJleHAiOjE3NzU1MTI0Mjd9.4CSPX0QzWSVwKsXyKjP96802iSOa3nDRQKlMIT1vZbc",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"productId\":\"69d2e16d782914f370af8868\",\r\n    \"quantity\":\"1\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/cart",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "cart"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get cart",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE4ODkwYTAzZmFkNmFlMGNlNmFkMSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc1NDI2MDI3LCJleHAiOjE3NzU1MTI0Mjd9.4CSPX0QzWSVwKsXyKjP96802iSOa3nDRQKlMIT1vZbc",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/v1/cart",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "cart"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update cart item",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE4ODkwYTAzZmFkNmFlMGNlNmFkMSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc1NDI2MDI3LCJleHAiOjE3NzU1MTI0Mjd9.4CSPX0QzWSVwKsXyKjP96802iSOa3nDRQKlMIT1vZbc",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"quantity\":3\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/cart/69d2e16d782914f370af8868",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "cart",
+                "69d2e16d782914f370af8868"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "remove cart item",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE4ODkwYTAzZmFkNmFlMGNlNmFkMSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc1NDI2MDI3LCJleHAiOjE3NzU1MTI0Mjd9.4CSPX0QzWSVwKsXyKjP96802iSOa3nDRQKlMIT1vZbc",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/cart/69d2e16d782914f370af8868",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "cart",
+                "69d2e16d782914f370af8868"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "clear cart",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE4ODkwYTAzZmFkNmFlMGNlNmFkMSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc1NDI2MDI3LCJleHAiOjE3NzU1MTI0Mjd9.4CSPX0QzWSVwKsXyKjP96802iSOa3nDRQKlMIT1vZbc",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/cart",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "cart"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "item": [
+        {
+          "name": "checkout",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE4ODkwYTAzZmFkNmFlMGNlNmFkMSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc1NDI2MDI3LCJleHAiOjE3NzU1MTI0Mjd9.4CSPX0QzWSVwKsXyKjP96802iSOa3nDRQKlMIT1vZbc",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"paymentMethod\": \"cod\",\r\n  \"shippingAddress\": {\r\n    \"city\": \"alex\",\r\n    \"street\": \"raml\",\r\n    \"building\": \"13A\",\r\n    \"phone\": \"01276571821\"\r\n  }\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/orders/checkout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "orders",
+                "checkout"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get my orders",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE4ODkwYTAzZmFkNmFlMGNlNmFkMSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc1NDI2MDI3LCJleHAiOjE3NzU1MTI0Mjd9.4CSPX0QzWSVwKsXyKjP96802iSOa3nDRQKlMIT1vZbc",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/orders",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get order by id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE4ODkwYTAzZmFkNmFlMGNlNmFkMSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc1NDI2MDI3LCJleHAiOjE3NzU1MTI0Mjd9.4CSPX0QzWSVwKsXyKjP96802iSOa3nDRQKlMIT1vZbc",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/orders/69d2e9d816346effdc694a58",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "orders",
+                "69d2e9d816346effdc694a58"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get every order",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/orders",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update order status",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"orderStatus\": \"shipped\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/orders/69d2e9d816346effdc694a58/status",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "orders",
+                "69d2e9d816346effdc694a58",
+                "status"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "staff",
+      "item": [
+        {
+          "name": "create staff",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"user\": \"69d36d2b9159158fa0cdcbdb\",\r\n  \"dailySalary\": 200,\r\n  \"department\": \"IT\",\r\n  \"joinDate\": \"2026-04-06\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "check in",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDM2ZDJiOTE1OTE1OGZhMGNkY2JkYiIsInJvbGUiOiJzdGFmZiIsImlhdCI6MTc3NTQ2Mzg4NiwiZXhwIjoxNzc1NTUwMjg2fQ.HcGrQLZBjaOCa98FGerg1JeZ3onItbpYAWZhBLUMzHk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"user\": \"69d36d2b9159158fa0cdcbdb\",\r\n  \"dailySalary\": 200,\r\n  \"department\": \"IT\",\r\n  \"joinDate\": \"2026-04-06\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/staff/checkin",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "staff",
+                "checkin"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "check out",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDM2ZDJiOTE1OTE1OGZhMGNkY2JkYiIsInJvbGUiOiJzdGFmZiIsImlhdCI6MTc3NTQ2Mzg4NiwiZXhwIjoxNzc1NTUwMjg2fQ.HcGrQLZBjaOCa98FGerg1JeZ3onItbpYAWZhBLUMzHk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"user\": \"69d36d2b9159158fa0cdcbdb\",\r\n  \"dailySalary\": 200,\r\n  \"department\": \"IT\",\r\n  \"joinDate\": \"2026-04-06\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/staff/checkout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "staff",
+                "checkout"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all staff",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get single staff",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update staff",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"dailySalary\": 350,\r\n  \"department\": \"Software\",\r\n  \"isActive\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete staff",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"amount\": 80,\r\n  \"reason\": \"Updated manual penalty\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "deduction",
+      "item": [
+        {
+          "name": "add deduction",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"month\": \"2026-04\",\r\n  \"amount\": 50,\r\n  \"reason\": \"Late arrival penalty\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d/deductions",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d",
+                "deductions"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get deductions",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d/deductions",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d",
+                "deductions"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update deduction",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"amount\": 80,\r\n  \"reason\": \"Updated manual penalty\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d/deductions/69d37a7de909aa0ed139fb3f",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d",
+                "deductions",
+                "69d37a7de909aa0ed139fb3f"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete deduction",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"amount\": 80,\r\n  \"reason\": \"Updated manual penalty\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d/deductions/69d37a7de909aa0ed139fb3f",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d",
+                "deductions",
+                "69d37a7de909aa0ed139fb3f"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "salary",
+      "item": [
+        {
+          "name": "calculate salary for month",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d/salary/2026-04",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d",
+                "salary",
+                "2026-04"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "adjust salary",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"adjustment\":100\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d/salary/2026-04/adjust",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d",
+                "salary",
+                "2026-04",
+                "adjust"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "pay salary",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDE3YTQ0MzEzZjc5YTUxNGM5MjNiYiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQzMDkxOCwiZXhwIjoxNzc1NTE3MzE4fQ.ZRbCd336TyAYRS2zXlCaHs7YlFRkdIZTIfFwYiKSjNY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/admin/staff/69d36f6be909aa0ed139fb3d/salary/2026-04/pay",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "staff",
+                "69d36f6be909aa0ed139fb3d",
+                "salary",
+                "2026-04",
+                "pay"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
